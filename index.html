@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WeatherPro gives you live weather, hourly forecasts, a 14-day outlook, rain probability, wind and air quality for cities worldwide.">
+  <meta name="theme-color" content="#071a3b">
+  <title>WeatherPro — Live Weather & 14-Day Forecast</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="WeatherPro home"><span class="logo">🌤️</span><span>Weather<span class="gold">Pro</span><small>Your weather, at a glance</small></span></a>
+  <nav><a href="#today">Today</a><a href="#hourly">Hourly</a><a href="#forecast">14-Day</a><a href="#details">Air Quality</a></nav>
+  <button id="themeBtn" class="icon-btn" title="Toggle theme">☾</button>
+</header>
+<main>
+  <section class="hero" id="today">
+    <div class="hero-content">
+      <div class="location-line"><div><span class="pin">📍</span><h1 id="cityName">London, United Kingdom</h1></div><button id="locBtn" class="outline">◎ Use my location</button></div>
+      <form id="searchForm" class="search"><input id="cityInput" placeholder="Search any city…" aria-label="City name"><button>Search</button></form>
+      <div class="current">
+        <div><div class="temp" id="temp">—°</div><div class="feels">Feels like <span id="feels">—°</span></div><div class="condition" id="condition">Loading weather…</div></div>
+        <div class="weather-emoji" id="weatherIcon">🌤️</div>
+        <div class="metrics"><p>💧 Humidity <b id="humidity">—%</b></p><p>🌬️ Wind <b id="wind">— km/h</b></p><p>◉ Pressure <b id="pressure">— hPa</b></p><p>◉ Visibility <b id="visibility">— km</b></p></div>
+      </div>
+      <div class="aqi-pill">🍃 Air quality <b id="aqi">Check local forecast</b></div>
+    </div>
+  </section>
+  <div class="ad-slot"><span>Advertisement</span><div>Ad placement — connect your approved AdSense account here</div></div>
+  <section class="panel" id="hourly"><div class="section-head"><h2>🕒 Next 24 Hours</h2><span id="updated">Live forecast</span></div><div class="hourly-list" id="hourlyList"><div class="loading">Loading hourly forecast…</div></div></section>
+  <section class="cards" id="details">
+    <article class="panel"><h2>☀️ Sun & Temperature</h2><div class="big-info" id="sunInfo">Sunrise and sunset details</div><div class="small-info" id="minmax">Daily high / low</div></article>
+    <article class="panel"><h2>💧 Humidity & Pressure</h2><div class="big-info"><span id="humidity2">—%</span><span id="pressure2">— hPa</span></div><div class="small-info">Current atmospheric conditions</div></article>
+    <article class="panel"><h2>🍃 Air Quality</h2><div class="big-info" id="aqiText">—</div><div class="small-info">Air quality information where available</div></article>
+    <article class="panel"><h2>🌧️ Rain Probability</h2><div class="big-info" id="rain">—%</div><div class="small-info">Chance of precipitation today</div></article>
+  </section>
+  <section class="panel" id="forecast"><div class="section-head"><h2>📅 14-Day Forecast</h2><span>Plan ahead</span></div><div class="forecast-grid" id="forecastList"><div class="loading">Loading forecast…</div></div></section>
+  <section class="panel about"><h2>Weather, at a glance</h2><p>WeatherPro brings current conditions and forecast information together in a clean, easy-to-read dashboard. Search locations worldwide, check the next 24 hours, and plan ahead with the extended forecast.</p></section>
+</main>
+<footer><div class="footer-brand">🌤️ Weather<span class="gold">Pro</span></div><p>Weather data provided by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Forecasts are informational and may change.</p><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="about.html">About</a><a href="mailto:weatherpro16@gmail.com">Contact</a></div><small>© <span id="year"></span> WeatherPro</small></footer>
+<script src="app.js"></script>
+</body>
+</html>
