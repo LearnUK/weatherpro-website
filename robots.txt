@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://learnuk.github.io/weatherpro-website/sitemap.xml
