@@ -57,6 +57,71 @@
 }
 </script>
 
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is WeatherPro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WeatherPro is a free weather dashboard providing current weather conditions, hourly forecasts, a 14-day forecast and air quality information for locations worldwide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does WeatherPro get its weather data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WeatherPro uses Open-Meteo weather and air quality APIs to provide forecast information and environmental data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the European Air Quality Index?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The European Air Quality Index (EAQI) indicates air pollution levels. WeatherPro also displays PM2.5, PM10, nitrogen dioxide and ozone estimates where available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I check the weather for another city?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use the city search box to find weather forecasts and air quality information for another location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can WeatherPro detect my current location?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Select Use my location and allow your browser to access your location. WeatherPro uses the coordinates to retrieve local weather information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the air quality readings from monitoring stations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WeatherPro displays model-based air quality estimates from Open-Meteo. They are not necessarily direct measurements from a local monitoring station."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is WeatherPro available on mobile devices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The WeatherPro website is designed to work on desktop computers, tablets and mobile devices."
+      }
+    }
+  ]
+}
+</script>
+
 </head>
 
 <body>
@@ -124,5 +189,6 @@
 </main>
 <footer><div class="footer-brand">🌤️ Weather<span class="gold">Pro</span></div><p>Weather data provided by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Forecasts are informational and may change.</p><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="about.html">About</a><a href="mailto:weatherpro16@gmail.com">Contact</a></div><small>© <span id="year"></span> WeatherPro</small></footer>
 <script src="app.js"></script>
+
 </body>
 </html>
