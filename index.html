@@ -83,7 +83,16 @@
   <section class="cards" id="details">
     <article class="panel"><h2>☀️ Sun & Temperature</h2><div class="big-info" id="sunInfo">Sunrise and sunset details</div><div class="small-info" id="minmax">Daily high / low</div></article>
     <article class="panel"><h2>💧 Humidity & Pressure</h2><div class="big-info"><span id="humidity2">—%</span><span id="pressure2">— hPa</span></div><div class="small-info">Current atmospheric conditions</div></article>
-    <article class="panel"><h2>🍃 Air Quality</h2><div class="big-info" id="aqiText">—</div><div class="small-info">Air quality information where available</div></article>
+    <article class="panel">
+  <h2>🍃 Air Quality</h2>
+  <div class="big-info" id="aqiText">—</div>
+  <div class="small-info" id="aqiDetails">
+    PM2.5 · PM10 · NO₂ · O₃
+  </div>
+  <div class="small-info" id="aqiUpdated">
+    Waiting for air quality data
+  </div>
+</article>
     <article class="panel"><h2>🌧️ Rain Probability</h2><div class="big-info" id="rain">—%</div><div class="small-info">Chance of precipitation today</div></article>
   </section>
   <section class="panel" id="forecast"><div class="section-head"><h2>📅 14-Day Forecast</h2><span>Plan ahead</span></div><div class="forecast-grid" id="forecastList"><div class="loading">Loading forecast…</div></div></section>
