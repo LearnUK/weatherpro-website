@@ -106,6 +106,18 @@ async function loadAirQuality(requestId) {
       pill.style.borderColor = border;
     }
 
+    // Apply AQI colour to the main Air Quality reading
+const aqiCard = $("aqiText");
+
+if (aqiCard) {
+  aqiCard.style.backgroundColor = background;
+  aqiCard.style.border = `1px solid ${border}`;
+  aqiCard.style.color = "#ffffff";
+  aqiCard.style.padding = "10px 14px";
+  aqiCard.style.borderRadius = "12px";
+  aqiCard.style.display = "inline-flex";
+}
+
     const formatPollutant = value =>
       value == null
         ? "—"
